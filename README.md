@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Leal Therapeutics is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Leal Therapeutics is a biotechnology company focused on developing innovative gene therapies and precision medicines. Founded with the mission to address unmet medical needs, the company leverages advanced molecular biology platforms to discover and develop treatments for rare genetic disorders. Leal Therapeutics collaborates with academic institutions and industry partners to advance its pipeline through preclinical and clinical stages, aiming to bring transformative therapies to patients worldwide. The organization emphasizes scientific rigor, regulatory compliance, and patient-centric approaches in its research and development efforts.
 
-**Areas:** Company
+**Areas:** Company · Biotechnology · Gene Therapy · Precision Medicine · Rare Diseases
 
 ## Leal Therapeutics on APIs.io
 
@@ -86,29 +86,29 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://lealtx.com)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 2.2** — minimal · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 44.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
